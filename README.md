@@ -20,10 +20,9 @@
 
 ### 🚀 Highlights & Experience
 
-- 📦 Contributed to the continuous improvement of **Codex Catalog**, maintaining its **Azure Marketplace** installer, refactoring code, and writing unit tests for custom Power BI visuals
-- ✨ Built and deployed three web platforms using **Nuxt** and **Strapi.js**, managing data migration scripts and end-to-end quality checks
-- 🌱 Was part of the **European DAEMON project**, collaborating within distributed, international teams and acting as the link between the **University of Málaga** and **TU Delft**
-- 🖌️ Outside of client work, I enjoy designing and building games and interactive tools from scratch
+- 📦 Maintained the **Azure Marketplace** Codex Catalog's installer, refactored code, and wrote unit tests for custom **Power BI** visuals
+- ✨ Built and deployed three web platforms with **Nuxt** and **Strapi.js**, handling data migration scripts and end-to-end quality checks
+- 🌱 Collaborated on the **European DAEMON project** across distributed international teams, connecting the **University of Málaga** and **TU Delft**
 
 ---
 
