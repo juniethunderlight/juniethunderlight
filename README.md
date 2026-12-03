@@ -1,4 +1,4 @@
-### Hi there, I'm Maria 👋
+### Hi there! I'm Maria ⚡
 
 - 🧑‍🎓 I'm a **Computer Engineer** from the University of Málaga, based in Spain
 - 💻 **Full Stack Software Developer** & **QA Automation Specialist** with **3+ years of experience**
@@ -29,9 +29,25 @@
 
 ### 🌳 Currently Exploring
 
-- 🎲 Building a full-stack tabletop RPG companion app from scratch using **Java (Spring Boot)** and **TypeScript**
+- 🎲 Building **HitosManager**, a full-stack tabletop RPG companion app from scratch using **Java (Spring Boot)** and **TypeScript**
 - 🧩 Exploring practical **AI tools and workflows** to streamline development and problem-solving
 - 🌍 Open to **remote Software Engineering or QA Automation roles** across **Spain, EU, and EMEA**
+
+---
+
+### 🏗️ Featured Projects
+
+- 🛡️ **[HitosManager](https://github.com/tu-usuario/HitosManager)** *(Java / Spring Boot, TypeScript)* — Full-stack tabletop RPG assistant for character sheet management and dice rolling tailored to the *Hitos* system
+- 👾 **[PKM_Scraper](https://github.com/tu-usuario/PKM_Scraper)** *(Python)* — Automated web scraper that extracts WikiDex entries and converts them into ready-to-use tabletop roleplay character sheets
+- 🔎 **[scrapper-objetos-robados](https://github.com/tu-usuario/scrapper-objetos-robados)** *(Python)* — Web scraper designed to detect and track potentially stolen items across secondhand marketplaces (eBay and Wallapop)
+- 🖥️ **Production Web Platforms (Nova Silva)** — Built and deployed [Nova Silva](https://www.novasilva.com/), [Codex Catalog](https://codexcatalog.novasilva.com/), and [Nova Silva Visuals](https://visuals.novasilva.com/)
+
+---
+
+### 💡 Fun Facts
+
+- 🐉 Avid **tabletop RPG** player and Game Master; most of my side projects start as tools for my own campaigns
+- 🎨 I also draw and write!
 
 ---
 
