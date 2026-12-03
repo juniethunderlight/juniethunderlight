@@ -1,7 +1,7 @@
 ### Hi there! I'm Maria ⚡
 
 - 🧑‍🎓 I'm a **Computer Engineer** from the University of Málaga, based in Spain
-- 💻 **Full Stack Software Developer** & **QA Automation Specialist** with **3+ years of experience**
+- 💻 **Full Stack Software Developer** & **QA Automation Specialist** with **3-4+ years of experience**
 - 📚 I also have experience as a researcher and a programming teacher! (for students aged 6 to 18)
 
 ---
